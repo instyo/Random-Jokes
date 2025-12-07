@@ -6,26 +6,41 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		440429282EE4E80900AFF155 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440429272EE4E80900AFF155 /* AppDelegate.swift */; };
+		4404292A2EE4E80900AFF155 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440429292EE4E80900AFF155 /* SceneDelegate.swift */; };
+		4404292C2EE4E80900AFF155 /* JokeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4404292B2EE4E80900AFF155 /* JokeViewController.swift */; };
+		4404292F2EE4E80900AFF155 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4404292D2EE4E80900AFF155 /* Main.storyboard */; };
+		440429312EE4E80B00AFF155 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 440429302EE4E80B00AFF155 /* Assets.xcassets */; };
+		440429342EE4E80B00AFF155 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 440429322EE4E80B00AFF155 /* LaunchScreen.storyboard */; };
+		440429652EE4EB9100AFF155 /* JokeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440429642EE4EB9100AFF155 /* JokeView.swift */; };
+		4404296B2EE4F75800AFF155 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440429662EE4F3D300AFF155 /* APIError.swift */; };
+		4404296C2EE4F75800AFF155 /* Joke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440429632EE4EB4F00AFF155 /* Joke.swift */; };
+		4404296D2EE4F75800AFF155 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4404296A2EE4F5C200AFF155 /* APIClient.swift */; };
+		4404296E2EE4F75800AFF155 /* JokeServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440429692EE4F5BB00AFF155 /* JokeServiceProtocol.swift */; };
+		4404296F2EE4F75800AFF155 /* JokeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440429682EE4F5B200AFF155 /* JokeService.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		440429242EE4E80900AFF155 /* Random Jokes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Random Jokes.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		440429272EE4E80900AFF155 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		440429292EE4E80900AFF155 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		4404292B2EE4E80900AFF155 /* JokeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeViewController.swift; sourceTree = "<group>"; };
+		4404292E2EE4E80900AFF155 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		440429302EE4E80B00AFF155 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		440429332EE4E80B00AFF155 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		440429352EE4E80B00AFF155 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		440429632EE4EB4F00AFF155 /* Joke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Joke.swift; sourceTree = "<group>"; };
+		440429642EE4EB9100AFF155 /* JokeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeView.swift; sourceTree = "<group>"; };
+		440429662EE4F3D300AFF155 /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		440429682EE4F5B200AFF155 /* JokeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeService.swift; sourceTree = "<group>"; };
+		440429692EE4F5BB00AFF155 /* JokeServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeServiceProtocol.swift; sourceTree = "<group>"; };
+		4404296A2EE4F5C200AFF155 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		440429362EE4E80B00AFF155 /* Exceptions for "Random Jokes" folder in "Random Jokes" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 440429232EE4E80900AFF155 /* Random Jokes */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		440429262EE4E80900AFF155 /* Random Jokes */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				440429362EE4E80B00AFF155 /* Exceptions for "Random Jokes" folder in "Random Jokes" target */,
-			);
 			path = "Random Jokes";
 			sourceTree = "<group>";
 		};
@@ -46,7 +61,14 @@
 			isa = PBXGroup;
 			children = (
 				440429262EE4E80900AFF155 /* Random Jokes */,
+				4404295C2EE4E88700AFF155 /* App */,
+				4404295D2EE4EA6800AFF155 /* Storyboard */,
 				440429252EE4E80900AFF155 /* Products */,
+				440429592EE4E83900AFF155 /* Resources */,
+				4404295E2EE4EAB800AFF155 /* View */,
+				440429602EE4EAC500AFF155 /* Controller */,
+				440429622EE4EAE400AFF155 /* Model */,
+				440429672EE4F48400AFF155 /* Services */,
 			);
 			sourceTree = "<group>";
 		};
@@ -56,6 +78,68 @@
 				440429242EE4E80900AFF155 /* Random Jokes.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		440429592EE4E83900AFF155 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				440429302EE4E80B00AFF155 /* Assets.xcassets */,
+				440429352EE4E80B00AFF155 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4404295C2EE4E88700AFF155 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				440429272EE4E80900AFF155 /* AppDelegate.swift */,
+				440429292EE4E80900AFF155 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4404295D2EE4EA6800AFF155 /* Storyboard */ = {
+			isa = PBXGroup;
+			children = (
+				440429322EE4E80B00AFF155 /* LaunchScreen.storyboard */,
+				4404292D2EE4E80900AFF155 /* Main.storyboard */,
+			);
+			path = Storyboard;
+			sourceTree = "<group>";
+		};
+		4404295E2EE4EAB800AFF155 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				440429642EE4EB9100AFF155 /* JokeView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		440429602EE4EAC500AFF155 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				4404292B2EE4E80900AFF155 /* JokeViewController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		440429622EE4EAE400AFF155 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				440429662EE4F3D300AFF155 /* APIError.swift */,
+				440429632EE4EB4F00AFF155 /* Joke.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		440429672EE4F48400AFF155 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4404296A2EE4F5C200AFF155 /* APIClient.swift */,
+				440429692EE4F5BB00AFF155 /* JokeServiceProtocol.swift */,
+				440429682EE4F5B200AFF155 /* JokeService.swift */,
+			);
+			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -122,6 +206,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				440429342EE4E80B00AFF155 /* LaunchScreen.storyboard in Resources */,
+				440429312EE4E80B00AFF155 /* Assets.xcassets in Resources */,
+				4404292F2EE4E80900AFF155 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +219,38 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4404296B2EE4F75800AFF155 /* APIError.swift in Sources */,
+				4404296C2EE4F75800AFF155 /* Joke.swift in Sources */,
+				4404296D2EE4F75800AFF155 /* APIClient.swift in Sources */,
+				4404296E2EE4F75800AFF155 /* JokeServiceProtocol.swift in Sources */,
+				4404296F2EE4F75800AFF155 /* JokeService.swift in Sources */,
+				4404292C2EE4E80900AFF155 /* JokeViewController.swift in Sources */,
+				440429652EE4EB9100AFF155 /* JokeView.swift in Sources */,
+				440429282EE4E80900AFF155 /* AppDelegate.swift in Sources */,
+				4404292A2EE4E80900AFF155 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4404292D2EE4E80900AFF155 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4404292E2EE4E80900AFF155 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		440429322EE4E80B00AFF155 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				440429332EE4E80B00AFF155 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		440429382EE4E80B00AFF155 /* Debug */ = {
@@ -147,7 +262,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Z5GXS6AYDN;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Random Jokes/Info.plist";
+				INFOPLIST_FILE = Resources/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -175,7 +290,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Z5GXS6AYDN;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Random Jokes/Info.plist";
+				INFOPLIST_FILE = Resources/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
